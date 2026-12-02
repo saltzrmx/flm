@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALTZ REMIX</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mobile-container">
+    
+    <!-- Top Header -->
+    <div class="header">
+      <img src="anu.png" alt="Logo Saltz" class="avatar">
+      <div class="header-text">
+        <h2>SALTZ REMIX</h2>
+        <p>FLM MURAH + ENAK? YA CUMAN DI SINI!!</p>
+      </div>
+    </div>
+
+    <!-- View 1: Dashboard -->
+    <div id="dashboard-view" class="view-section active">
+      <div class="card">
+        <div class="promo-title">- WELCOME TO SALTZ REMIX SHOP -</div>
+        
+        <div class="divider"></div>
+        
+        <div class="discount">PROMO FLM DISKON 40%</div>
+        <div class="discount">🔥Gass Order Bosku!!🔥</div>
+        
+        <div class="btn-group">
+          <a href="https://wa.me/6289668697722" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-brands fa-whatsapp"></i>
+            WhatsApp
+          </a>
+          <a href="https://whatsapp.com/channel/0029VbEFGEF7IUYLjbTNeq47" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-regular fa-star"></i>
+            Testimoni
+          </a>
+          <a href="https://linktr.ee/saltzcoopys" target="_blank" rel="noopener noreferrer" class="action-btn">
+            <i class="fa-solid fa-globe"></i>
+            Sosmed
+          </a>
+        </div>
+        <div class="divider"></div>
+        <div class="instruction">
+          KLIK KERANJANG DIBAWAH<br>UNTUK PREVIEW FLM
+        </div>
+      </div>
+    </div>
+
+    <!-- View 2: Keranjang / Preview FLM (Grid 2 Kolom) -->
+    <div id="keranjang-view" class="view-section">
+      <div class="products-grid">
+
+        <!-- Produk 1 -->
+        <div class="card product-card">
+          <div class="cover-art">
+            <img src="logo.png" alt="SALTZ REMIX Cover Art">
+          </div>
+
+          <div class="audio-player">
+            <div class="progress-bar-container" onclick="seekAudio(event, 'audio1', 'progress-bar1')">
+              <div class="progress-bar" id="progress-bar1"></div>
+            </div>
+            <div class="time-info">
+              <span id="current-time1">0:00</span>
+              <span id="duration1">0:00</span>
+            </div>
+          </div>
+
+          <div class="track-title">IMAM SIDIK - BERDUA DENGANMU</div>
+          <div class="price">IDR 5̶0̶.̶0̶0̶0̶,̶0̶0̶</div>
+          <div class="price2">IDR 30.000,00</div>
+          <div class="sales">Terjual 0</div>
+
+          <div class="buy-controls">
+            <button type="button" class="play-btn" onclick="togglePlay('audio1', this)" aria-label="Play Audio">
+              <i class="fa-solid fa-play"></i>
+            </button>
+            <a href="https://wa.me/6289668697722?text=Halo%20Bang%20Saltz,%20mau%20beli%20Flm%20IMAM%20SIDIK%20-%20BERDUA%20DENGANMU" target="_blank" rel="noopener noreferrer" class="buy-btn">
+              🛒 Order
+            </a>
+          </div>
+          <audio id="audio1" src="berdua.mp3" preload="metadata"></audio>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="card product-card">
+          <div class="cover-art">
+            <img src="logo.png" alt="SALTZ REMIX Cover Art">
+          </div>
+
+          <div class="audio-player">
+            <div class="progress-bar-container" onclick="seekAudio(event, 'audio2', 'progress-bar2')">
+              <div class="progress-bar" id="progress-bar2"></div>
+            </div>
+            <div class="time-info">
+              <span id="current-time2">0:00</span>
+              <span id="duration2">0:00</span>
+            </div>
+          </div>
+
+          <div class="track-title">AGAA BETCH - DISAAT AKU MENCINTAIMU</div>
+          <div class="price">IDR 5̶0̶.̶0̶0̶0̶,̶0̶0̶</div>
+          <div class="price2">IDR 30.000,00</div>
+          <div class="sales">Terjual 0</div>
+
+          <div class="buy-controls">
+            <button type="button" class="play-btn" onclick="togglePlay('audio2', this)" aria-label="Play Audio">
+              <i class="fa-solid fa-play"></i>
+            </button>
+            <a href="https://wa.me/6289668697722?text=Halo%20Bang%20Saltz,%20mau%20beli%20Flm%20AGAA%20BETCH%20-%20DISAAT%20AKU%20MENCINTAIMU" target="_blank" rel="noopener noreferrer" class="buy-btn">
+              🛒 Order
+            </a>
+          </div>
+          <audio id="audio2" src="disaatakumencintaimu.mp3" preload="metadata"></audio>
+        </div>
+
+        <!-- Produk 3 (Baru: BABAD - BUKA HATIMU) -->
+        <div class="card product-card">
+          <div class="cover-art">
+            <img src="logo.png" alt="SALTZ REMIX Cover Art">
+          </div>
+
+          <div class="audio-player">
+            <div class="progress-bar-container" onclick="seekAudio(event, 'audio3', 'progress-bar3')">
+              <div class="progress-bar" id="progress-bar3"></div>
+            </div>
+            <div class="time-info">
+              <span id="current-time3">0:00</span>
+              <span id="duration3">0:00</span>
+            </div>
+          </div>
+
+          <div class="track-title">BABAD - BUKA HATIMU</div>
+          <div class="price">IDR 5̶0̶.̶0̶0̶0̶,̶0̶0̶</div>
+          <div class="price2">IDR 30.000,00</div>
+          <div class="sales">Terjual 0</div>
+
+          <div class="buy-controls">
+            <button type="button" class="play-btn" onclick="togglePlay('audio3', this)" aria-label="Play Audio">
+              <i class="fa-solid fa-play"></i>
+            </button>
+            <a href="https://wa.me/6289668697722?text=Halo%20Bang%20Saltz,%20mau%20beli%20Flm%20BABAD%20-%20BUKA%20HATIMU" target="_blank" rel="noopener noreferrer" class="buy-btn">
+              🛒 Order
+            </a>
+          </div>
+          <audio id="audio3" src="babad.mp3" preload="metadata"></audio>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <div class="bottom-nav">
+      <button type="button" class="nav-item active" onclick="switchTab('dashboard')">
+        <i class="fa-solid fa-desktop"></i>
+        <span>Dashboard</span>
+      </button>
+      <button type="button" class="nav-item" onclick="switchTab('keranjang')">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Keranjang</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    // @ts-nocheck
+    function switchTab(tabName) {
+      const dashboardView = document.getElementById('dashboard-view');
+      const keranjangView = document.getElementById('keranjang-view');
+      const navItems = document.querySelectorAll('.nav-item');
+
+      if (tabName === 'dashboard') {
+        dashboardView.classList.add('active');
+        keranjangView.classList.remove('active');
+        navItems[0].classList.add('active');
+        navItems[1].classList.remove('active');
+      } else if (tabName === 'keranjang') {
+        keranjangView.classList.add('active');
+        dashboardView.classList.remove('active');
+        navItems[1].classList.add('active');
+        navItems[0].classList.remove('active');
+      }
+    }
+
+    // Fungsi Play/Pause Multi-Audio
+    function togglePlay(audioId, btn) {
+      const audio = document.getElementById(audioId);
+      const icon = btn.querySelector('i');
+
+      // Pause audio lain yang sedang berputar
+      document.querySelectorAll('audio').forEach(a => {
+        if (a.id !== audioId && !a.paused) {
+          a.pause();
+          const otherBtn = a.parentElement.querySelector('.play-btn i');
+          if (otherBtn) otherBtn.className = 'fa-solid fa-play';
+        }
+      });
+
+      if (audio.paused) {
+        audio.play();
+        icon.className = 'fa-solid fa-pause';
+      } else {
+        audio.pause();
+        icon.className = 'fa-solid fa-play';
+      }
+    }
+
+    // Handle Progress & Durasi untuk semua audio
+    document.querySelectorAll('audio').forEach((audio, index) => {
+      const idNum = index + 1;
+      const progressBar = document.getElementById(`progress-bar${idNum}`);
+      const currentTimeEl = document.getElementById(`current-time${idNum}`);
+      const durationEl = document.getElementById(`duration${idNum}`);
+
+      audio.addEventListener('timeupdate', () => {
+        if (audio.duration) {
+          const progressPercent = (audio.currentTime / audio.duration) * 100;
+          progressBar.style.width = `${progressPercent}%`;
+          currentTimeEl.textContent = formatTime(audio.currentTime);
+        }
+      });
+
+      const setDuration = () => {
+        if (audio.duration && !isNaN(audio.duration)) {
+          durationEl.textContent = formatTime(audio.duration);
+        }
+      };
+
+      if (audio.readyState >= 1) {
+        setDuration();
+      } else {
+        audio.addEventListener('loadedmetadata', setDuration);
+      }
+
+      audio.addEventListener('ended', () => {
+        const btnIcon = audio.parentElement.querySelector('.play-btn i');
+        if (btnIcon) btnIcon.className = 'fa-solid fa-play';
+        progressBar.style.width = '0%';
+        audio.currentTime = 0;
+      });
+    });
+
+    // Seek Audio
+    function seekAudio(e, audioId, progressBarId) {
+      const audio = document.getElementById(audioId);
+      const container = e.currentTarget;
+      const width = container.clientWidth;
+      const clickX = e.offsetX;
+      if (audio.duration) {
+        audio.currentTime = (clickX / width) * audio.duration;
+      }
+    }
+
+    // Format Detik ke Menit:Detik
+    function formatTime(seconds) {
+      const min = Math.floor(seconds / 60);
+      const sec = Math.floor(seconds % 60);
+      return `${min}:${sec < 10 ? '0' : ''}${sec}`;
+    }
+  </script>
+</body>
+</html>
