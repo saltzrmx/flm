@@ -120,7 +120,7 @@
           <audio id="audio2" src="disaatakumencintaimu.mp3" preload="metadata"></audio>
         </div>
 
-        <!-- Produk 3 (Baru: BABAD - BUKA HATIMU) -->
+        <!-- Produk 3 -->
         <div class="card product-card">
           <div class="cover-art">
             <img src="logo.png" alt="SALTZ REMIX Cover Art">
@@ -150,6 +150,38 @@
             </a>
           </div>
           <audio id="audio3" src="babad.mp3" preload="metadata"></audio>
+        </div>
+
+        <!-- Produk 4 (Baru: ELART - MENUNGSO) -->
+        <div class="card product-card">
+          <div class="cover-art">
+            <img src="logo.png" alt="SALTZ REMIX Cover Art">
+          </div>
+
+          <div class="audio-player">
+            <div class="progress-bar-container" onclick="seekAudio(event, 'audio4', 'progress-bar4')">
+              <div class="progress-bar" id="progress-bar4"></div>
+            </div>
+            <div class="time-info">
+              <span id="current-time4">0:00</span>
+              <span id="duration4">0:00</span>
+            </div>
+          </div>
+
+          <div class="track-title">ELART - MENUNGSO</div>
+          <div class="price">IDR 5̶0̶.̶0̶0̶0̶,̶0̶0̶</div>
+          <div class="price2">IDR 30.000,00</div>
+          <div class="sales">Terjual 0</div>
+
+          <div class="buy-controls">
+            <button type="button" class="play-btn" onclick="togglePlay('audio4', this)" aria-label="Play Audio">
+              <i class="fa-solid fa-play"></i>
+            </button>
+            <a href="https://wa.me/6289668697722?text=Halo%20Bang%20Saltz,%20mau%20beli%20Flm%20ELART%20-%20MENUNGSO" target="_blank" rel="noopener noreferrer" class="buy-btn">
+              🛒 Order
+            </a>
+          </div>
+          <audio id="audio4" src="menungso.mp3" preload="metadata"></audio>
         </div>
 
       </div>
@@ -212,7 +244,7 @@
       }
     }
 
-    // Handle Progress & Durasi untuk semua audio
+    // Handle Progress & Durasi untuk semua audio (Otomatis mendeteksi semua audio)
     document.querySelectorAll('audio').forEach((audio, index) => {
       const idNum = index + 1;
       const progressBar = document.getElementById(`progress-bar${idNum}`);
@@ -222,14 +254,14 @@
       audio.addEventListener('timeupdate', () => {
         if (audio.duration) {
           const progressPercent = (audio.currentTime / audio.duration) * 100;
-          progressBar.style.width = `${progressPercent}%`;
-          currentTimeEl.textContent = formatTime(audio.currentTime);
+          if (progressBar) progressBar.style.width = `${progressPercent}%`;
+          if (currentTimeEl) currentTimeEl.textContent = formatTime(audio.currentTime);
         }
       });
 
       const setDuration = () => {
         if (audio.duration && !isNaN(audio.duration)) {
-          durationEl.textContent = formatTime(audio.duration);
+          if (durationEl) durationEl.textContent = formatTime(audio.duration);
         }
       };
 
@@ -242,7 +274,7 @@
       audio.addEventListener('ended', () => {
         const btnIcon = audio.parentElement.querySelector('.play-btn i');
         if (btnIcon) btnIcon.className = 'fa-solid fa-play';
-        progressBar.style.width = '0%';
+        if (progressBar) progressBar.style.width = '0%';
         audio.currentTime = 0;
       });
     });
@@ -266,4 +298,4 @@
     }
   </script>
 </body>
-</html>
+  </html>
